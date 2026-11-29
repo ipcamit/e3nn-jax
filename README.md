@@ -1,7 +1,7 @@
 # E3NN-B3: Equivariant Neural Networks with Uncertainty Quantification Using Bayes-By-Backpropogation
 
 This is a fork of e3nn-jax that implements necessary changes to support Bayes-By-Backpropogation (BBB) for uncertainty quantification in equivariant neural networks.
-Please see the AI generated preview paper for more details. A more detailed proper paper will be released soon.
+Please see the AI generated preview paper for more details (./E3NN-B3.pdf). A more detailed proper paper will be released soon.
 Right now out of the box, only the equinox layers are supported, and support for other libraries will be added in the future if needed.
 
 # Usage
